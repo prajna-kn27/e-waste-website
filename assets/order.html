@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Schedule Pickup</title>
+<style>
+body{font-family:Arial;background:#f4fbf7;padding:50px}
+.box{max-width:500px;margin:auto;background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.05)}
+input,textarea{width:100%;padding:10px;margin:10px 0}
+button{background:#0ea579;color:white;padding:10px;border:none;width:100%;cursor:pointer}
+button:hover{background:#0b8f74}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Schedule Pickup</h2>
+
+<form action="forms/order-handler.php" method="POST">
+
+<label>Selected Item</label>
+<input type="text" name="item" id="itemField" readonly>
+
+<label>Your Name</label>
+<input type="text" name="name" required>
+
+<label>Phone</label>
+<input type="text" name="phone" required>
+
+<label>Address</label>
+<textarea name="address" required></textarea>
+
+<button type="submit">Place Order</button>
+
+</form>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("itemField").value = params.get("item");
+</script>
+
+</body>
+</html>

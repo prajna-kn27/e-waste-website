@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services | E‑Waste Disposal</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg:#f2fcf7;
+      --card:#ffffff;
+      --accent1:#0b513d;
+      --accent2:#0b8f74;
+      --muted:#526967;
+      --radius:14px;
+      --shadow: 0 14px 38px rgba(7,22,21,0.06);
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;background:linear-gradient(180deg,var(--bg),#eaf7f1);margin:0;color:#05352f}
+    .wrap{max-width:var(--max);margin:28px auto;padding:18px}
+
+    /* NAV */
+    nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:grid;place-items:center;color:white;font-weight:700}
+    .nav-links{display:flex;gap:12px}
+    .nav-links a{text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:10px}
+    .nav-links a:hover{background:rgba(11,139,116,0.06);color:#0b4c3f}
+
+    header.service-header{display:flex;justify-content:space-between;align-items:center;gap:16px;background:linear-gradient(180deg,rgba(255,255,255,0.92),rgba(255,255,255,0.85));padding:20px;border-radius:18px;box-shadow:var(--shadow)}
+    header h1{margin:0;font-size:clamp(22px,3.6vw,34px)}
+    header p{margin:6px 0 0;color:var(--muted)}
+
+    /* grid */
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+    .service-card{background:var(--card);padding:18px;border-radius:14px;box-shadow:var(--shadow);transition:transform .24s cubic-bezier(.2,.9,.3,1),box-shadow .24s;display:flex;flex-direction:column;gap:12px}
+    .service-card:hover{transform:translateY(-8px);box-shadow:0 26px 60px rgba(7,22,21,0.09)}
+    .service-card i{font-size:26px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;padding:12px;border-radius:12px;width:56px;height:56px;display:grid;place-items:center}
+    .service-card h3{margin:0}
+    .service-card p{margin:0;color:var(--muted)}
+    .service-btn{display:inline-block;margin-top:auto;padding:10px 14px;border-radius:12px;text-decoration:none;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;font-weight:700;box-shadow:0 8px 30px rgba(7,22,21,0.06)}
+
+    /* badges & small details */
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(11,139,116,0.09);color:#08614a;font-weight:700;font-size:13px}
+
+    /* timeline */
+    .timeline{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+    .step{flex:1;min-width:200px;background:linear-gradient(180deg,rgba(11,139,116,0.04),transparent);padding:12px;border-radius:12px}
+    .step strong{display:block;margin-bottom:6px}
+
+    /* extra services */
+    .extra-services{margin-top:24px;background:var(--card);padding:18px;border-radius:14px;box-shadow:var(--shadow)}
+    .extra-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .extra-list div{padding:12px;border-radius:12px;background:linear-gradient(180deg,rgba(11,139,116,0.03),transparent)}
+
+    /* pickup form modal */
+    .btn-outline{padding:10px 12px;border-radius:10px;border:1px solid rgba(7,22,21,0.06);background:white;text-decoration:none;color:var(--muted);display:inline-block}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted)}
+
+    @media(max-width:980px){.services-grid{grid-template-columns:repeat(2,1fr)}.extra-list{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.services-grid{grid-template-columns:1fr}.nav-links{display:none}.extra-list{grid-template-columns:1fr};header.service-header{flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><div class="logo">E</div><div><strong>E‑Waste Disposal</strong><div style="font-size:12px;color:var(--muted)">Recycle • Recover • Reuse</div></div></a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <header class="service-header">
+      <div>
+        <h1>Our Services</h1>
+        <p>Your trusted partner for safe and responsible e-waste disposal.</p>
+
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+          <a class="service-btn" href="pickup.html">Request Pickup</a>
+          <a class="btn-outline" href="contact.html">Contact Support</a>
+        </div>
+      </div>
+
+      <div style="min-width:220px;text-align:right">
+        <div class="pill">Certified Process</div>
+        <div style="height:10px"></div>
+        <div class="pill">Secure Data Wiping</div>
+      </div>
+    </header>
+
+    <section class="services-grid">
+      <article class="service-card">
+        <i class="fa-solid fa-truck"></i>
+        <h3>E‑Waste Pickup Service</h3>
+        <p>Book a hassle-free pickup from your home or office. Our certified team collects electronics safely, with contactless pickup available.</p>
+        <div class="timeline" aria-hidden="true">
+          <div class="step"><strong>Step 1</strong>Book online or call our helpline</div>
+          <div class="step"><strong>Step 2</strong>We schedule a pickup time</div>
+          <div class="step"><strong>Step 3</strong>We collect & issue receipt</div>
+        </div>
+        <a class="service-btn" href="pickup.html">Request Pickup</a>
+      </article>
+
+      <article class="service-card">
+        <i class="fa-solid fa-location-dot"></i>
+        <h3>Collection Centers</h3>
+        <p>Drop your unused or broken electronics at our nearby collection centers across the city. Find verified, safe drop-off locations.</p>
+        <ul style="margin:8px 0 0 18px;color:var(--muted)">
+          <li>Secure drop-off bins</li>
+          <li>Device sorting & logging</li>
+          <li>Weekend hours available</li>
+        </ul>
+        <a class="service-btn" href="centers.html">Find a Center</a>
+      </article>
+
+      <article class="service-card">
+        <i class="fa-solid fa-recycle"></i>
+        <h3>Recycling & Recovery</h3>
+        <p>We follow eco-friendly recycling processes to extract reusable metals and safely dispose of toxins. Materials recovered are processed at certified facilities.</p>
+        <ul style="margin:8px 0 0 18px;color:var(--muted)">
+          <li>Metal & plastic separation</li>
+          <li>Battery treatment</li>
+          <li>Responsible disposal of hazardous parts</li>
+        </ul>
+        <a class="service-btn" href="process.html">Our Process</a>
+      </article>
+
+    </section>
+
+    <section class="extra-services" id="pickup">
+      <h2 style="margin-top:0">Additional Services We Provide</h2>
+      <div class="extra-list">
+        <div>
+          <i class="fa-solid fa-shield-halved"></i>
+          <h4>Data Destruction</h4>
+          <p style="margin:6px 0 0;color:var(--muted)">Secure wiping and certified destruction of storage media to protect privacy.</p>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-users"></i>
+          <h4>Corporate Programs</h4>
+          <p style="margin:6px 0 0;color:var(--muted)">Bulk pickup, asset tracking and compliance reporting for businesses.</p>
+        </div>
+
+        <div>
+          <i class="fa-solid fa-bullhorn"></i>
+          <h4>Awareness & Workshops</h4>
+          <p style="margin:6px 0 0;color:var(--muted)">School programs, community drives and corporate workshops on e‑waste awareness.</p>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="service-btn" href="corporate.html">Book Corporate Pickup</a>
+       <a class="btn-outline" href="certificate copy.pdf" download>Download Certificate</a>
+ 
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 E‑Waste Disposal. Committed to sustainable recycling.</p>
+    </footer>
+  </div>
+
+  <script>
+    // small UI nicety: smooth scroll to pickup section
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click', e=>{
+        const id = a.getAttribute('href');
+        if(id.length>1){
+          e.preventDefault();
+          document.querySelector(id).scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      })
+    })
+  </script>
+</body>
+</html>

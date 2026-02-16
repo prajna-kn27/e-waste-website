@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collection Centers | E-Waste Disposal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  font-family:Inter,sans-serif;
+  background:linear-gradient(180deg,#f2fcf7,#eaf7f1);
+  margin:0;
+}
+.container{
+  max-width:1000px;
+  margin:50px auto;
+  padding:20px;
+}
+h2{text-align:center;color:#0b513d}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+.card{
+  background:white;
+  padding:20px;
+  border-radius:16px;
+  box-shadow:0 14px 38px rgba(7,22,21,0.06);
+}
+button{
+  background:linear-gradient(90deg,#0b513d,#0b8f74);
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:10px;
+  margin-top:10px;
+  cursor:pointer;
+}
+a{text-decoration:none;color:#0b8f74;display:block;margin-top:20px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Our Collection Centers</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Bangalore Center</h3>
+      <p>MG Road, Bangalore</p>
+      <p>Mon–Sat | 9AM – 6PM</p>
+      <button onclick="alert('Opening Google Maps...')">Get Directions</button>
+    </div>
+
+    <div class="card">
+      <h3>Hyderabad Center</h3>
+      <p>Hitech City, Hyderabad</p>
+      <p>Mon–Sun | 10AM – 7PM</p>
+      <button onclick="alert('Opening Google Maps...')">Get Directions</button>
+    </div>
+
+    <div class="card">
+      <h3>Mumbai Center</h3>
+      <p>Andheri East, Mumbai</p>
+      <p>Mon–Sat | 9AM – 5PM</p>
+      <button onclick="alert('Opening Google Maps...')">Get Directions</button>
+    </div>
+
+  </div>
+
+  <a href="services.html">← Back to Services</a>
+</div>
+
+</body>
+</html>

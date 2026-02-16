@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | E‑Waste Disposal</title>
+
+  <!-- Google font + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg: #f6fbf8;
+      --card: #ffffff;
+      --accent-1: #0ea579;
+      --accent-2: #0b8f74;
+      --muted: #51656a;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(7,22,21,0.06);
+      --max-width: 1000px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;background:linear-gradient(180deg,var(--bg),#ecf7f2);margin:0;color:#06362f}
+    .wrap{max-width:var(--max-width);margin:28px auto;padding:20px}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{background:linear-gradient(135deg,var(--accent-1),var(--accent-2));color:white;padding:10px;border-radius:10px;width:44px;height:44px;display:grid;place-items:center;font-weight:700}
+    .nav-links{display:flex;gap:12px}
+    .nav-links a{text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:10px}
+    .nav-links a:hover{background:rgba(11,139,116,0.06);color:#0b4c3f}
+
+    header.about-header{background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.8));padding:26px;border-radius:16px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 260px;gap:18px;align-items:center}
+    header h1{margin:0;font-size:clamp(24px,3.8vw,34px)}
+    header p{margin:6px 0 0;color:var(--muted)}
+
+    .hero-stat{background:linear-gradient(180deg,#fff,rgba(255,255,255,0.96));padding:12px;border-radius:10px;text-align:center}
+    .hero-stat strong{display:block;font-size:20px}
+    .hero-stat p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .about-section{margin-top:18px;background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+    .about-section + .about-section{margin-top:14px}
+    .about-section h2{display:flex;gap:10px;align-items:center;margin:0 0 10px}
+    .about-section p{color:var(--muted);margin:0 0 12px}
+
+    .about-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .about-list li{padding:8px 10px;background:linear-gradient(180deg,rgba(11,139,116,0.03),transparent);border-radius:8px;color:#0b4c3f}
+
+    .info-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .info-card{padding:12px;border-radius:10px;background:var(--card);box-shadow:var(--shadow)}
+    .info-card i{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;padding:12px;border-radius:10px;font-size:18px}
+    .info-card h3{margin:10px 0 6px}
+    .info-card p{color:var(--muted);margin:0}
+
+    .mission-box{display:flex;gap:12px;flex-wrap:wrap}
+    .mission-box > div{flex:1;min-width:220px;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(11,139,116,0.03),transparent)}
+
+    .about-values{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+    .about-values li{padding:10px 12px;background:var(--card);border-radius:10px;box-shadow:var(--shadow);min-width:180px;color:#0b4c3f}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted)}
+
+    @media(max-width:900px){header.about-header{grid-template-columns:1fr} .info-cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:580px){.about-list{grid-template-columns:1fr}.info-cards{grid-template-columns:1fr}.nav-links{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><div class="logo">E</div><div><strong>E‑Waste Disposal</strong><div style="font-size:12px;color:var(--muted)">Sustainable recycling</div></div></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <header class="about-header">
+      <div>
+        <h1>About E‑Waste Disposal</h1>
+        <p>We make electronic recycling simple, secure, and beneficial for the planet and your community.</p>
+
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+          <a href="services.html" style="padding:10px 14px;border-radius:10px;text-decoration:none;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;font-weight:600">Schedule Pickup</a>
+          <a href="contact.html" style="padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid rgba(7,22,21,0.06);color:var(--muted)">Contact Us</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="hero-stat"><strong>12,400 kg</strong><p>Materials recovered</p></div>
+        <div style="height:10px"></div>
+        <div class="hero-stat"><strong>2,300+</strong><p>Devices recycled</p></div>
+      </div>
+    </header>
+
+    <section class="about-section">
+      <h2><i class="fa-solid fa-bolt" style="color:var(--accent-2)"></i> What is E‑Waste?</h2>
+      <p>E‑waste is any discarded electronic device — from phones and laptops to batteries and appliances. Rapid product turnover and limited repair options mean more devices reach end-of-life every year.</p>
+
+      <ul class="about-list">
+        <li><i class="fa-solid fa-circle-check"></i> Damaged or outdated gadgets</li>
+        <li><i class="fa-solid fa-circle-check"></i> Household appliances</li>
+        <li><i class="fa-solid fa-circle-check"></i> Batteries and chargers</li>
+        <li><i class="fa-solid fa-circle-check"></i> Office equipment</li>
+      </ul>
+    </section>
+
+    <section class="about-section">
+      <h2><i class="fa-solid fa-triangle-exclamation" style="color:#d97706"></i> Why Proper Disposal Matters</h2>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <i class="fa-solid fa-skull"></i>
+          <h3>Avoid Toxic Pollution</h3>
+          <p>Lead, mercury and other toxins can leak from electronics if they end up in landfills.</p>
+        </div>
+
+        <div class="info-card">
+          <i class="fa-solid fa-recycle"></i>
+          <h3>Save Resources</h3>
+          <p>Recovering metals and plastics reduces the need for mining and manufacturing new materials.</p>
+        </div>
+
+        <div class="info-card">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h3>Protect Data</h3>
+          <p>We offer certified data wiping and secure disposal of storage devices to protect your privacy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section mission">
+      <h2><i class="fa-solid fa-leaf" style="color:var(--accent-1)"></i> Mission & Vision</h2>
+      <p>We aim to make e‑waste management accessible and responsible — turning end‑of‑life electronics into resources for reuse and recycling.</p>
+
+      <div class="mission-box">
+        <div>
+          <h3><i class="fa-solid fa-bullseye"></i> Mission</h3>
+          <p>Enable safe recycling and raise community awareness through education and convenient services.</p>
+        </div>
+        <div>
+          <h3><i class="fa-solid fa-eye"></i> Vision</h3>
+          <p>A world where devices are designed for reuse, and e‑waste is a resource — not a hazard.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2><i class="fa-solid fa-hand-holding-heart" style="color:#ef4444"></i> Our Core Values</h2>
+      <ul class="about-values">
+        <li><i class="fa-solid fa-star"></i> Environmental responsibility</li>
+        <li><i class="fa-solid fa-shield-halved"></i> Safety & transparency</li>
+        <li><i class="fa-solid fa-users"></i> Community engagement</li>
+        <li><i class="fa-solid fa-lightbulb"></i> Innovation</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2025 E‑Waste Disposal — designed for a cleaner tomorrow</p>
+    </footer>
+  </div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | E‑Waste Disposal</title>
+
+  <!-- Google font + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg: #f6fbf8;
+      --card: #ffffff;
+      --accent-1: #0ea579;
+      --accent-2: #0b8f74;
+      --muted: #51656a;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(7,22,21,0.06);
+      --max-width: 1000px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial;background:linear-gradient(180deg,var(--bg),#ecf7f2);margin:0;color:#06362f}
+    .wrap{max-width:var(--max-width);margin:28px auto;padding:20px}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{background:linear-gradient(135deg,var(--accent-1),var(--accent-2));color:white;padding:10px;border-radius:10px;width:44px;height:44px;display:grid;place-items:center;font-weight:700}
+    .nav-links{display:flex;gap:12px}
+    .nav-links a{text-decoration:none;color:var(--muted);padding:8px 12px;border-radius:10px}
+    .nav-links a:hover{background:rgba(11,139,116,0.06);color:#0b4c3f}
+
+    header.about-header{background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(255,255,255,0.8));padding:26px;border-radius:16px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 260px;gap:18px;align-items:center}
+    header h1{margin:0;font-size:clamp(24px,3.8vw,34px)}
+    header p{margin:6px 0 0;color:var(--muted)}
+
+    .hero-stat{background:linear-gradient(180deg,#fff,rgba(255,255,255,0.96));padding:12px;border-radius:10px;text-align:center}
+    .hero-stat strong{display:block;font-size:20px}
+    .hero-stat p{margin:6px 0 0;color:var(--muted);font-size:13px}
+
+    .about-section{margin-top:18px;background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+    .about-section + .about-section{margin-top:14px}
+    .about-section h2{display:flex;gap:10px;align-items:center;margin:0 0 10px}
+    .about-section p{color:var(--muted);margin:0 0 12px}
+
+    .about-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .about-list li{padding:8px 10px;background:linear-gradient(180deg,rgba(11,139,116,0.03),transparent);border-radius:8px;color:#0b4c3f}
+
+    .info-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .info-card{padding:12px;border-radius:10px;background:var(--card);box-shadow:var(--shadow)}
+    .info-card i{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;padding:12px;border-radius:10px;font-size:18px}
+    .info-card h3{margin:10px 0 6px}
+    .info-card p{color:var(--muted);margin:0}
+
+    .mission-box{display:flex;gap:12px;flex-wrap:wrap}
+    .mission-box > div{flex:1;min-width:220px;padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(11,139,116,0.03),transparent)}
+
+    .about-values{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+    .about-values li{padding:10px 12px;background:var(--card);border-radius:10px;box-shadow:var(--shadow);min-width:180px;color:#0b4c3f}
+
+    footer{margin-top:18px;text-align:center;color:var(--muted)}
+
+    @media(max-width:900px){header.about-header{grid-template-columns:1fr} .info-cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:580px){.about-list{grid-template-columns:1fr}.info-cards{grid-template-columns:1fr}.nav-links{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html"><div class="logo">E</div><div><strong>E‑Waste Disposal</strong><div style="font-size:12px;color:var(--muted)">Sustainable recycling</div></div></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <header class="about-header">
+      <div>
+        <h1>About E‑Waste Disposal</h1>
+        <p>We make electronic recycling simple, secure, and beneficial for the planet and your community.</p>
+
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+          <a href="services.html" style="padding:10px 14px;border-radius:10px;text-decoration:none;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;font-weight:600">Schedule Pickup</a>
+          <a href="contact.html" style="padding:10px 14px;border-radius:10px;text-decoration:none;border:1px solid rgba(7,22,21,0.06);color:var(--muted)">Contact Us</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="hero-stat"><strong>12,400 kg</strong><p>Materials recovered</p></div>
+        <div style="height:10px"></div>
+        <div class="hero-stat"><strong>2,300+</strong><p>Devices recycled</p></div>
+      </div>
+    </header>
+
+    <section class="about-section">
+      <h2><i class="fa-solid fa-bolt" style="color:var(--accent-2)"></i> What is E‑Waste?</h2>
+      <p>E‑waste is any discarded electronic device — from phones and laptops to batteries and appliances. Rapid product turnover and limited repair options mean more devices reach end-of-life every year.</p>
+
+      <ul class="about-list">
+        <li><i class="fa-solid fa-circle-check"></i> Damaged or outdated gadgets</li>
+        <li><i class="fa-solid fa-circle-check"></i> Household appliances</li>
+        <li><i class="fa-solid fa-circle-check"></i> Batteries and chargers</li>
+        <li><i class="fa-solid fa-circle-check"></i> Office equipment</li>
+      </ul>
+    </section>
+
+    <section class="about-section">
+      <h2><i class="fa-solid fa-triangle-exclamation" style="color:#d97706"></i> Why Proper Disposal Matters</h2>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <i class="fa-solid fa-skull"></i>
+          <h3>Avoid Toxic Pollution</h3>
+          <p>Lead, mercury and other toxins can leak from electronics if they end up in landfills.</p>
+        </div>
+
+        <div class="info-card">
+          <i class="fa-solid fa-recycle"></i>
+          <h3>Save Resources</h3>
+          <p>Recovering metals and plastics reduces the need for mining and manufacturing new materials.</p>
+        </div>
+
+        <div class="info-card">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h3>Protect Data</h3>
+          <p>We offer certified data wiping and secure disposal of storage devices to protect your privacy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section mission">
+      <h2><i class="fa-solid fa-leaf" style="color:var(--accent-1)"></i> Mission & Vision</h2>
+      <p>We aim to make e‑waste management accessible and responsible — turning end‑of‑life electronics into resources for reuse and recycling.</p>
+
+      <div class="mission-box">
+        <div>
+          <h3><i class="fa-solid fa-bullseye"></i> Mission</h3>
+          <p>Enable safe recycling and raise community awareness through education and convenient services.</p>
+        </div>
+        <div>
+          <h3><i class="fa-solid fa-eye"></i> Vision</h3>
+          <p>A world where devices are designed for reuse, and e‑waste is a resource — not a hazard.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section">
+      <h2><i class="fa-solid fa-hand-holding-heart" style="color:#ef4444"></i> Our Core Values</h2>
+      <ul class="about-values">
+        <li><i class="fa-solid fa-star"></i> Environmental responsibility</li>
+        <li><i class="fa-solid fa-shield-halved"></i> Safety & transparency</li>
+        <li><i class="fa-solid fa-users"></i> Community engagement</li>
+        <li><i class="fa-solid fa-lightbulb"></i> Innovation</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2025 E‑Waste Disposal — designed for a cleaner tomorrow</p>
+    </footer>
+  </div>
+
+</body>
+</html>

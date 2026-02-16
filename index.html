@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E‑Waste Disposal | Home</title>
+
+  <!-- Google Font + Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root{
+      --bg:#f6fbf8;
+      --card:#ffffff;
+      --accent-1:#0ea579;
+      --accent-2:#0b8f74;
+      --muted:#6b7280;
+      --glass: rgba(255,255,255,0.7);
+      --max-width:1100px;
+      --radius:14px;
+      --shadow: 0 8px 30px rgba(7, 22, 21, 0.08);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg), #ecf7f2 60%);
+      color:#0b2a24;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    /* Container */
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+
+    /* NAV */
+    nav{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;
+    }
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{background:linear-gradient(135deg,var(--accent-1),var(--accent-2));color:white;padding:10px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;font-weight:700;box-shadow:var(--shadow)}
+
+    .nav-links{display:flex;gap:14px;align-items:center}
+    .nav-links a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px}
+    .nav-links a:hover{background:var(--glass);color:#084b40}
+
+    .cta{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+
+    /* HERO */
+    .hero{
+      display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:36px 0
+    }
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));padding:36px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .hero h1{margin:0 0 12px;font-size:clamp(28px,4.5vw,42px)}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .btn{display:inline-block;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:600;box-shadow:0 6px 20px rgba(7,22,21,0.12)}
+
+    .stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+    .stat{background:rgba(11,139,116,0.06);padding:10px 12px;border-radius:10px;color:#085b4b;font-weight:700}
+
+    /* CARDS GRID */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:28px 0}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow);transition:transform .28s ease, box-shadow .28s ease}
+    .card:hover{transform:translateY(-8px);box-shadow:0 18px 45px rgba(7,22,21,0.12)}
+    .card i{font-size:28px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));color:white;padding:14px;border-radius:10px}
+    .card h3{margin:12px 0 8px}
+    .card p{color:var(--muted);margin:0}
+
+    /* STEPS */
+    .steps{display:flex;gap:12px;margin-top:8px}
+    .step{flex:1;background:linear-gradient(180deg,rgba(11,139,116,0.04),transparent);padding:12px;border-radius:10px;text-align:center}
+    .step strong{display:block;margin-bottom:6px}
+
+    /* QUICK LINKS */
+    .quick-links ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .quick-links a{display:block;padding:10px;border-radius:10px;background:var(--card);text-decoration:none;color:#0b2a24;box-shadow:var(--shadow)}
+
+    /* FOOTER */
+    footer{margin-top:36px;padding:20px 0;color:var(--muted);text-align:center}
+
+    /* RESPONSIVE */
+    @media(max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:640px){
+      .nav-links{display:none}
+      .grid{grid-template-columns:1fr}
+      .container{padding:16px}
+    }
+
+    /* small helper */
+    .muted{color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="index.html">
+        <div class="logo">E</div>
+        <div>
+          <div style="font-weight:700">E‑Waste Disposal</div>
+          <div style="font-size:12px;color:var(--muted)">Responsible recycling & reuse</div>
+        </div>
+      </a>
+
+      <div class="nav-links" aria-hidden="false">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="categories.html">Categories</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <a class="cta" href="services.html">Schedule Pickup</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Safe & Sustainable E‑Waste Recycling</h1>
+        <p>Join thousands of households and businesses that responsibly recycle electronics. We extract valuable materials, prevent pollution, and help communities.</p>
+
+        <a class="btn" href="services.html">Get a Free Pickup</a>
+
+        <div class="stats" aria-hidden="true">
+          <div class="stat">+12,400 kg recovered</div>
+          <div class="stat">2,300 devices recycled</div>
+          <div class="stat">100% certified process</div>
+        </div>
+
+        <div style="margin-top:18px;" class="muted">Need help knowing what to recycle? Check our <a href="categories.html">E‑Waste Categories</a>.</div>
+      </div>
+
+      <aside>
+        <div class="card" style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+          <div style="display:flex;justify-content:space-between;width:100%">
+            <div style="font-weight:700">How it works</div>
+            <div style="font-size:12px;color:var(--muted)">Quick — Eco — Safe</div>
+          </div>
+
+          <div class="steps">
+            <div class="step"><strong>1</strong>Book Pickup</div>
+            <div class="step"><strong>2</strong>We collect</div>
+            <div class="step"><strong>3</strong>Certified recycling</div>
+          </div>
+
+          <div style="margin-top:12px;color:var(--muted);font-size:14px">We follow safety and data‑sanitization standards. Ask about secure data wiping for storage devices.</div>
+
+          <div style="width:100%;margin-top:12px;display:flex;gap:8px">
+            <a href="contact.html" style="flex:1;text-align:center;padding:10px;border-radius:10px;text-decoration:none;border:1px solid rgba(7,22,21,0.06)">Contact Us</a>
+            <a href="services.html" class="btn" style="flex:1;text-align:center">Book Now</a>
+          </div>
+        </div>
+
+        <div style="height:18px"></div>
+
+        <div class="card">
+          <h3 style="margin:0 0 8px">What we accept</h3>
+          <p class="muted" style="margin:0 0 10px">Phones, laptops, chargers, printers, batteries, TVs, small appliances and more.</p>
+          <ul style="margin:0;padding-left:18px;color:var(--muted)">
+            <li>Household electronics</li>
+            <li>Office equipment</li>
+            <li>Small appliances</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <!-- INFO CARDS -->
+    <section class="grid">
+      <article class="card">
+        <i class="fa-solid fa-recycle"></i>
+        <h3>Environmental Benefits</h3>
+        <p>Proper recycling prevents hazardous materials like lead and mercury from contaminating soil and water.</p>
+      </article>
+
+      <article class="card">
+        <i class="fa-solid fa-microchip"></i>
+        <h3>Resource Recovery</h3>
+        <p>We recover precious metals and components to reduce mining and lower the carbon footprint of new devices.</p>
+      </article>
+
+      <article class="card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <h3>Data Security</h3>
+        <p>Device data is handled securely — we offer certified wiping and destruction options for drives.</p>
+      </article>
+
+      <article class="card">
+        <i class="fa-solid fa-truck"></i>
+        <h3>Convenient Pickup</h3>
+        <p>Schedule a time that works for you. We collect from homes and businesses with contactless pickup options.</p>
+      </article>
+
+      <article class="card">
+        <i class="fa-solid fa-users"></i>
+        <h3>Community Programs</h3>
+        <p>We partner with schools and NGOs for collection drives and awareness campaigns.</p>
+      </article>
+
+      <article class="card">
+        <i class="fa-solid fa-leaf"></i>
+        <h3>Certifications</h3>
+        <p>Our process follows industry best practices and local regulations. Ask for certificate details during pickup.</p>
+      </article>
+    </section>
+
+    <!-- QUICK LINKS -->
+    <section class="quick-links">
+      <h2 style="margin:0 0 12px">Quick Links</h2>
+      <ul>
+        <li><a href="categories.html">View E‑Waste Categories</a></li>
+        <li><a href="services.html">Schedule a Pickup</a></li>
+        <li><a href="about.html">How We Work</a></li>
+        <li><a href="contact.html">Reach Us</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+        <div style="font-weight:600">E‑Waste Disposal</div>
+        <div class="muted">© 2025 All rights reserved • Designed for sustainable reuse</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple: make nav accessible on small screens by toggling .nav-links
+    // (You can later replace with a hamburger button.)
+    (function(){
+      const mql = window.matchMedia('(max-width:640px)');
+      const nav = document.querySelector('.nav-links');
+      if(!nav) return;
+      function adapt(){
+        if(mql.matches){
+          nav.style.display = 'none';
+        } else {
+          nav.style.display = 'flex';
+        }
+      }
+      adapt();
+      mql.addListener(adapt);
+    })();
+  </script>
+</body>
+</html>

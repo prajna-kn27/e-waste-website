@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request Pickup | E-Waste Disposal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  font-family:Inter, sans-serif;
+  background:linear-gradient(180deg,#f2fcf7,#eaf7f1);
+  margin:0;
+}
+.container{
+  max-width:600px;
+  margin:60px auto;
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 14px 38px rgba(7,22,21,0.06);
+}
+h2{margin-top:0;color:#0b513d}
+input, textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+button{
+  background:linear-gradient(90deg,#0b513d,#0b8f74);
+  color:white;
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+  width:100%;
+}
+.success{
+  margin-top:15px;
+  padding:12px;
+  background:#e6fff4;
+  color:#0b513d;
+  border-radius:10px;
+  display:none;
+}
+a{
+  display:inline-block;
+  margin-top:15px;
+  text-decoration:none;
+  color:#0b8f74;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Schedule E-Waste Pickup</h2>
+
+  <form onsubmit="return submitPickup()">
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <textarea placeholder="Pickup Address" required></textarea>
+    <input type="date" required>
+    <button type="submit">Submit Pickup Request</button>
+  </form>
+
+  <div class="success" id="successMsg">
+    ✅ Pickup Successful! Our team will contact you within 24 hours.
+  </div>
+
+  <a href="services.html">← Back to Services</a>
+</div>
+
+<script>
+function submitPickup(){
+  document.getElementById("successMsg").style.display="block";
+  return false;
+}
+</script>
+
+</body>
+</html>
